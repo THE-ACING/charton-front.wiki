@@ -14,9 +14,17 @@ Backend Components:
 
 <img width="1064" alt="image" src="https://github.com/user-attachments/assets/e6a1b2b2-f83b-4523-9b0e-1af59114618d" />
 
-# Лабораторна робота 6, 7 (Богдан Гілевич)
-CI:
-https://github.com/THE-ACING/charton-back/commit/c100f2ec46d09cbeee82258b2685dbe22e9a00d6
+# Лабораторна робота 6 (Красовський Микола і Богдан Гілевич)
+
+Дописали інтеграційні тести. Розгортаємо сервіси через docker compose і запускаємо командою pytest
 
 Tests:
 https://github.com/THE-ACING/charton-back/commit/65ceec0aafbc4c88c99b6b63781bada37bbdb523
+
+# Лабораторна робота 7 (Богдан Гілевич)
+
+Розібрався в CI/CD
+
+CI:
+https://github.com/THE-ACING/charton-back/commit/c100f2ec46d09cbeee82258b2685dbe22e9a00d6
+
