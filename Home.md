@@ -10,4 +10,5 @@ Frontend Components:
 
 Backend Components:
 
-<img width="1064" alt="image" src="https://github.com/user-attachments/assets/6f44bda8-ac65-4693-8e38-f315ba98de04" />
+<img width="1064" alt="image" src="https://github.com/user-attachments/assets/e6a1b2b2-f83b-4523-9b0e-1af59114618d" />
+
